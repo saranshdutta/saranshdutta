@@ -11,7 +11,11 @@
 ## 🌙 About Me
 Hey! I’m **Saransh Dutta**,<br>
 Computer Science Undergraduate | Software Engineering | Problem Solving <br> <br>
-I'm a Computer Science and Engineering undergraduate at SRM Institute of Science and Technology, interested in building reliable software systems, solving complex problems, and understanding how applications work beyond the user interface.
+I'm a Computer Science and Engineering undergraduate at SRM Institute of Science and Technology, passionate about building practical software, solving challenging problems, and understanding how systems work behind the scenes.
+
+Most of my work involves building real-world applications across backend engineering, full-stack development, cloud technologies, and algorithmic problem-solving.
+
+I enjoy working beyond the user interface — designing APIs, working with databases, exploring system architecture, and writing code that is reliable, efficient, and maintainable.
 
 My interests include backend engineering, full-stack development, data structures and algorithms, and system design.
 
