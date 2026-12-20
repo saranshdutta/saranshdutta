@@ -8,13 +8,18 @@
 
 ---
 
-## 🌙 Introduction
-Hey! I’m **Saransh Dutta**, a Computer Science Engineering student who believes:
-- every bug is just an **undocumented feature** 🐛  
-- spending hours optimizing code for milliseconds is completely reasonable  
-- “one last commit” is a myth  
+## 🌙 About Me
+Hey! I’m **Saransh Dutta**,<br>
+Computer Science Undergraduate | Software Engineering | Problem Solving <br> <br>
+I'm a Computer Science and Engineering undergraduate at SRM Institute of Science and Technology, interested in building reliable software systems, solving complex problems, and understanding how applications work beyond the user interface.
 
-I enjoy solving **DSA problems**, building **web applications**, and learning technologies that make software cleaner, faster, and more scalable.
+My interests include backend engineering, full-stack development, data structures and algorithms, and system design.
+
+🎓 B.Tech in Computer Science and Engineering (2024–2028)  
+💻 **Focused on Data Structures & Algorithms using C++**  
+⚙️ **Interested in backend engineering, scalable systems, and software architecture**  
+🚀 **Building practical applications that solve real-world problems**  
+🏆 **34th Place — ICPC Chennai Multi-Provincial 2025**
 
 ---
 
