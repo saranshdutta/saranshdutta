@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,100:0077FF&height=190&section=header&text=Saransh%20Dutta&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=CSE%20Undergraduate%20%C2%B7%20Backend%20%26%20Cloud%20%C2%B7%20Competitive%20Programmer&descSize=18&descAlignY=60" width="100%" alt="Saransh Dutta banner" />
+<h1 align="center">Saransh Dutta</h1>
+<h3 align="center">CSE Undergraduate | Backend & Cloud | Competitive Programmer</h3>
 
 <a href="https://github.com/saranshdutta">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=00B8D4&center=true&vCenter=true&width=760&lines=B.Tech+CSE+%40+SRM+Institute+of+Science+and+Technology;C%2B%2B+%7C+Data+Structures+%26+Algorithms;Serverless+on+AWS+%7C+Full-Stack+%7C+IoT;34th+Place+%E2%80%94+ICPC+Chennai+2025" alt="Typing intro" />
@@ -120,7 +121,5 @@ I solve problems in **C++**, co-lead the competitive programming domain at **CHi
 <a href="https://leetcode.com/u/saranshdutta/"><img src="https://img.shields.io/badge/LeetCode-saranshdutta-FFD54A?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 
 <br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00E5FF&height=110&section=footer" width="100%" alt="" />
 
 </div>
