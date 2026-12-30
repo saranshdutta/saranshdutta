@@ -116,6 +116,7 @@ I solve problems in **C++**, co-lead the competitive programming domain at **CHi
 
 <div align="center">
 
+<a href="https://saranshdutta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-saranshdutta.vercel.app-7CFF6B?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
 <a href="mailto:saransh.dutta02@gmail.com"><img src="https://img.shields.io/badge/Email-saransh.dutta02%40gmail.com-00E5FF?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/saranshdutta/"><img src="https://img.shields.io/badge/LinkedIn-saranshdutta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/u/saranshdutta/"><img src="https://img.shields.io/badge/LeetCode-saranshdutta-FFD54A?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
