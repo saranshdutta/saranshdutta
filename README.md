@@ -71,7 +71,51 @@ I solve problems in **C++**, co-lead the competitive programming domain at **CHi
   </tr>
 </table>
 
-<sub>More on my <a href="https://github.com/saranshdutta?tab=repositories">repositories</a> page, including a <a href="https://github.com/saranshdutta/Smart-Dispatch-System">Smart Dispatch System</a> and a <a href="https://github.com/saranshdutta/hospital_management_system">hospital management system</a>.</sub>
+### 🧪 Built on my own
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🚗 <a href="https://github.com/saranshdutta/Smart-Dispatch-System">Smart Dispatch System</a></h3>
+      <sub><b>Ride-matching simulator</b></sub>
+      <br/><br/>
+      Compares three ways of matching drivers to passengers.
+      <ul>
+        <li>Greedy, min-heap and Dijkstra routing strategies</li>
+        <li>REST API, live dashboard and a benchmark suite across fleet sizes</li>
+        <li>Automated tests run on every push with GitHub Actions</li>
+      </ul>
+      <img src="https://skillicons.dev/icons?i=python,fastapi,js&theme=dark" alt="Python, FastAPI, JavaScript" />
+      <br/><sub>Python · FastAPI · Chart.js</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>⏰ <a href="https://github.com/saranshdutta/Calaram">Calaram</a></h3>
+      <sub><b>A calculator that is secretly an alarm clock</b></sub>
+      <br/><br/>
+      Type a time on an iOS-style calculator keypad and press <code>=</code> to set an alarm.
+      <ul>
+        <li>Repeat days, snooze, notifications and screen wake lock</li>
+        <li>Works offline and installs as a PWA, with alarms saved in IndexedDB</li>
+      </ul>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=dark" alt="Next.js, React, TypeScript, Tailwind CSS" />
+      <br/><sub>Next.js · TypeScript · Zustand</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🌟 <a href="https://github.com/saranshdutta/DayMark">DayMark</a></h3>
+      <sub><b>Student habit and wellness tracker</b></sub>
+      <br/><br/>
+      One dashboard for mood, sleep, water, goals and focus sessions.
+      <ul>
+        <li>Express API with JWT login and a Prisma database</li>
+        <li>React dashboard with charts and a Pomodoro-style focus timer</li>
+      </ul>
+      <img src="https://skillicons.dev/icons?i=react,nodejs,express,prisma&theme=dark" alt="React, Node.js, Express, Prisma" />
+      <br/><sub>React · Node.js · Prisma</sub>
+    </td>
+  </tr>
+</table>
+
+<sub>More on my <a href="https://github.com/saranshdutta?tab=repositories">repositories</a> page, including a <a href="https://github.com/saranshdutta/hospital_management_system">hospital management system</a> (FastAPI, MySQL, React).</sub>
 
 ---
 
